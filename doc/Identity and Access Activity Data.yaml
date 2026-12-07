@@ -1108,6 +1108,7 @@
 - Name: rawDataStr
   ProductCode:
   - opa
+  - aad
   Description_EN: The Windows event raw contents
   Sample:
   - "{\n   \"EventData\" : {\n      \"LogonType\" : \"\",\n      \"TargetDomainName\"\
