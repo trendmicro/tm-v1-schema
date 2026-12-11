@@ -243,6 +243,7 @@ This documentation provides detailed information about all fields available for 
           <li>Agentless Vulnerability &amp; Threat Detection</li>
           <li>Cloud IPS</li>
           <li>dan</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -341,6 +342,7 @@ This documentation provides detailed information about all fields available for 
           <li>Apex One</li>
           <li>Endpoint &amp; Workload Security</li>
           <li>Deep Security</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -449,6 +451,7 @@ This documentation provides detailed information about all fields available for 
           <li>Mobile Network Security</li>
           <li>Deep Discovery Analyzer</li>
           <li>Cloud IPS</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -508,6 +511,7 @@ This documentation provides detailed information about all fields available for 
           <li>Apex One as a Service</li>
           <li>Email Sensor</li>
           <li>Deep Discovery Analyzer</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -745,6 +749,7 @@ This documentation provides detailed information about all fields available for 
           <li>File Security Storage</li>
           <li>Agentless Vulnerability &amp; Threat Detection</li>
           <li>Deep Discovery Analyzer</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -792,6 +797,7 @@ This documentation provides detailed information about all fields available for 
           <li>TXOne StellarOne</li>
           <li>File Security</li>
           <li>File Security Storage</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -973,6 +979,7 @@ This documentation provides detailed information about all fields available for 
           <li>Virtual Network Sensor</li>
           <li>Deep Security</li>
           <li>Apex One as a Service</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1151,6 +1158,7 @@ This documentation provides detailed information about all fields available for 
           <li>Endpoint &amp; Workload Security</li>
           <li>Apex One as a Service</li>
           <li>Deep Security</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1196,6 +1204,7 @@ This documentation provides detailed information about all fields available for 
           <li>TippingPoint Security Management System</li>
           <li>Endpoint Sensor</li>
           <li>Cloud One Network Security</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1218,6 +1227,7 @@ This documentation provides detailed information about all fields available for 
           <li>Deep Security</li>
           <li>Apex One as a Service</li>
           <li>Endpoint Sensor</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1308,6 +1318,7 @@ This documentation provides detailed information about all fields available for 
           <li>Container Security</li>
           <li>Email Sensor</li>
           <li>Deep Discovery Analyzer</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1335,6 +1346,7 @@ This documentation provides detailed information about all fields available for 
           <li>Deep Security</li>
           <li>Container Security</li>
           <li>dan</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1358,6 +1370,7 @@ This documentation provides detailed information about all fields available for 
           <li>Deep Security</li>
           <li>Apex One as a Service</li>
           <li>Container Security</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1495,6 +1508,7 @@ This documentation provides detailed information about all fields available for 
           <li>Agentless Vulnerability &amp; Threat Detection</li>
           <li>Deep Discovery Analyzer</li>
           <li>dan</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1609,6 +1623,7 @@ This documentation provides detailed information about all fields available for 
           <li>Zero Trust Secure Access - Private Access</li>
           <li>Deep Discovery Analyzer</li>
           <li>dan</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1635,6 +1650,7 @@ This documentation provides detailed information about all fields available for 
           <li>Zero Trust Secure Access - Internet Access</li>
           <li>Zero Trust Secure Access - Private Access</li>
           <li>Email Sensor</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1652,6 +1668,7 @@ This documentation provides detailed information about all fields available for 
           <li>Virtual Network Sensor</li>
           <li>Apex One as a Service</li>
           <li>Deep Security</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1674,6 +1691,7 @@ This documentation provides detailed information about all fields available for 
           <li>Virtual Network Sensor</li>
           <li>Apex One as a Service</li>
           <li>Deep Security</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1697,6 +1715,7 @@ This documentation provides detailed information about all fields available for 
           <li>Virtual Network Sensor</li>
           <li>Apex One as a Service</li>
           <li>Deep Security</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1860,6 +1879,7 @@ This documentation provides detailed information about all fields available for 
           <li>Virtual Network Sensor</li>
           <li>Apex One as a Service</li>
           <li>Deep Security</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1890,6 +1910,7 @@ This documentation provides detailed information about all fields available for 
           <li>Mobile Network Security</li>
           <li>Deep Discovery Analyzer</li>
           <li>dan</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1939,6 +1960,7 @@ This documentation provides detailed information about all fields available for 
           <li>Deep Security</li>
           <li>TXOne EdgeOne</li>
           <li>Deep Discovery Analyzer</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -1990,6 +2012,7 @@ This documentation provides detailed information about all fields available for 
           <li>Mobile Network Security</li>
           <li>Deep Discovery Analyzer</li>
           <li>Cloud IPS</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -2022,6 +2045,7 @@ This documentation provides detailed information about all fields available for 
           <li>Mobile Network Security</li>
           <li>Deep Discovery Analyzer</li>
           <li>Cloud IPS</li>
+          <li>Data Detection and Response</li>
         </ul>
       </td>
     </tr>
@@ -2139,6 +2163,62 @@ This documentation provides detailed information about all fields available for 
       </td>
     </tr>
     <tr>
+      <td class="field-name">userDefinedRuleId</td>
+      <td class="type">string</td>
+      <td class="searchable">true</td>
+      <td class="general-field">-</td>
+      <td class="description">The user-defined rule ID</td>
+      <td class="example">im_rule:uic:1086cf40-d321-45d3-836c-51617dfbf93d</td>
+      <td class="products">
+        <ul>
+          <li>Endpoint &amp; Workload Security</li>
+          <li>Deep Security</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="field-name">userDefinedRuleName</td>
+      <td class="type">string</td>
+      <td class="searchable">true</td>
+      <td class="general-field">-</td>
+      <td class="description">The user-defined rule name or description</td>
+      <td class="example">LI-Simple-CustomRule</td>
+      <td class="products">
+        <ul>
+          <li>Endpoint &amp; Workload Security</li>
+          <li>Deep Security</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="field-name">userDefinedSubRuleId</td>
+      <td class="type">string</td>
+      <td class="searchable">true</td>
+      <td class="general-field">-</td>
+      <td class="description">The user-defined sub-rule ID</td>
+      <td class="example">100099</td>
+      <td class="products">
+        <ul>
+          <li>Endpoint &amp; Workload Security</li>
+          <li>Deep Security</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="field-name">userDefinedSubRuleName</td>
+      <td class="type">string</td>
+      <td class="searchable">true</td>
+      <td class="general-field">-</td>
+      <td class="description">The user-defined sub-rule name or description</td>
+      <td class="example">LI Custom Rule test data</td>
+      <td class="products">
+        <ul>
+          <li>Endpoint &amp; Workload Security</li>
+          <li>Deep Security</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
       <td class="field-name">wasEntity</td>
       <td class="type">string</td>
       <td class="searchable">true</td>
@@ -2184,7 +2264,7 @@ This documentation provides detailed information about all fields available for 
 </div>
 
 ## Field Statistics
-- **Total Fields:** 79
+- **Total Fields:** 83
 - **Layer:** Endpoint
 - **Product:** Deep Security
 

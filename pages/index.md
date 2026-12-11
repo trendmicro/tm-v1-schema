@@ -124,7 +124,7 @@ This page provides links to detailed field documentation for all products organi
       <div class="stat-label">Products</div>
     </div>
     <div class="stat-item">
-      <span class="stat-number">3279</span>
+      <span class="stat-number">3347</span>
       <div class="stat-label">Total Fields</div>
     </div>
   </div>
@@ -264,7 +264,7 @@ This page provides links to detailed field documentation for all products organi
       <a href="Endpoint/Data%20Detection%20and%20Response" class="product-link">
         <div class="product-info">
           <span>Data Detection and Response</span>
-          <span class="field-count">37 fields</span>
+          <span class="field-count">96 fields</span>
         </div>
       </a>
     </li>
@@ -272,7 +272,7 @@ This page provides links to detailed field documentation for all products organi
       <a href="Endpoint/Deep%20Security" class="product-link">
         <div class="product-info">
           <span>Deep Security</span>
-          <span class="field-count">79 fields</span>
+          <span class="field-count">83 fields</span>
         </div>
       </a>
     </li>
@@ -280,7 +280,7 @@ This page provides links to detailed field documentation for all products organi
       <a href="Endpoint/Endpoint%20%26%20Workload%20Security" class="product-link">
         <div class="product-info">
           <span>Endpoint & Workload Security</span>
-          <span class="field-count">334 fields</span>
+          <span class="field-count">338 fields</span>
         </div>
       </a>
     </li>
@@ -310,7 +310,7 @@ This page provides links to detailed field documentation for all products organi
       <a href="Identity/Microsoft%20Entra%20ID" class="product-link">
         <div class="product-info">
           <span>Microsoft Entra ID</span>
-          <span class="field-count">73 fields</span>
+          <span class="field-count">74 fields</span>
         </div>
       </a>
     </li>

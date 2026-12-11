@@ -1506,7 +1506,12 @@ This documentation provides detailed information about all fields available for 
 </li>
         </ul>
       </td>
-      <td class="products">Active Directory (on-premises)</td>
+      <td class="products">
+        <ul>
+          <li>Active Directory (on-premises)</li>
+          <li>Microsoft Entra ID</li>
+        </ul>
+      </td>
     </tr>
     <tr>
       <td class="field-name">rt</td>

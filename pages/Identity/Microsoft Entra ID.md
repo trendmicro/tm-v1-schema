@@ -798,6 +798,53 @@ This documentation provides detailed information about all fields available for 
       </td>
     </tr>
     <tr>
+      <td class="field-name">rawDataStr</td>
+      <td class="type">string</td>
+      <td class="searchable">true</td>
+      <td class="general-field">-</td>
+      <td class="description">The Windows event raw contents</td>
+      <td class="example">
+        <ul>
+          <li>{
+   &quot;EventData&quot; : {
+      &quot;LogonType&quot; : &quot;&quot;,
+      &quot;TargetDomainName&quot; : &quot;&quot;,
+      &quot;TargetLogonId&quot; : &quot;&quot;,
+      &quot;TargetUserName&quot; : &quot;&quot;,
+      &quot;TargetUserSid&quot; : &quot;&quot;
+   }
+}
+</li>
+          <li>{
+   &quot;EventData&quot; : {
+      &quot;LogonType&quot; : &quot;10&quot;,
+      &quot;TargetDomainName&quot; : &quot;AFASADV&quot;,
+      &quot;TargetLogonId&quot; : &quot;14941011731&quot;,
+      &quot;TargetUserName&quot; : &quot;administrator&quot;,
+      &quot;TargetUserSid&quot; : &quot;S-1-5-21-1507008304-2416677881-2121376573-500&quot;
+   }
+}
+</li>
+          <li>{
+   &quot;EventData&quot; : {
+      &quot;LogonType&quot; : &quot;10&quot;,
+      &quot;TargetDomainName&quot; : &quot;AIS&quot;,
+      &quot;TargetLogonId&quot; : &quot;216921070&quot;,
+      &quot;TargetUserName&quot; : &quot;MWoodr01&quot;,
+      &quot;TargetUserSid&quot; : &quot;S-1-5-21-1873864278-1756520048-3043165120-15057&quot;
+   }
+}
+</li>
+        </ul>
+      </td>
+      <td class="products">
+        <ul>
+          <li>Active Directory (on-premises)</li>
+          <li>Microsoft Entra ID</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
       <td class="field-name">requestMethod</td>
       <td class="type">string</td>
       <td class="searchable">true</td>
@@ -1151,7 +1198,7 @@ This documentation provides detailed information about all fields available for 
 </div>
 
 ## Field Statistics
-- **Total Fields:** 73
+- **Total Fields:** 74
 - **Layer:** Identity
 - **Product:** Microsoft Entra ID
 
