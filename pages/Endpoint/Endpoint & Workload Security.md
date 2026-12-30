@@ -7012,7 +7012,7 @@ if ($arrService.Status -ne &quot;Running&quot;)
       <td class="searchable">true</td>
       <td class="general-field">-</td>
       <td class="description">The trigger information</td>
-      <td class="example">[ordereddict({&#x27;triggerModule&#x27;: &#x27;ODS&#x27;, &#x27;triggerReason&#x27;: &#x27;System Schedule Scan&#x27;})]</td>
+      <td class="example">[ordereddict([(&#x27;triggerModule&#x27;, &#x27;ODS&#x27;), (&#x27;triggerReason&#x27;, &#x27;System Schedule Scan&#x27;)])]</td>
       <td class="products">
         <ul>
           <li>Apex One as a Service</li>

@@ -72,6 +72,7 @@
 - Name: vendorRaw
   ProductCode:
   - aml
+  - sgm
   Description_EN: The original event log string
   Sample: '{"RoleLocation": "Japan East", "Stamp": "FDWorker", "ReleaseVersion": "6.2024.42.16+5d1e2c2.release_2024w42",
     "time": "2025-01-13T01:27:41.8080097Z"}'
@@ -82,9 +83,11 @@
 - Name: eventId
   ProductCode:
   - aml
+  - sgm
   Description_EN: The event ID
   Sample:
   - '1500001'
+  - '1500002'
   DL_Type: string
   DL_CommonKey:
   DL_Searchable: true

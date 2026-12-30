@@ -582,8 +582,18 @@ This documentation provides detailed information about all fields available for 
       <td class="searchable">true</td>
       <td class="general-field">-</td>
       <td class="description">The event ID</td>
-      <td class="example">1500001</td>
-      <td class="products">XDR for Cloud - Azure Activity Logs</td>
+      <td class="example">
+        <ul>
+          <li>1500001</li>
+          <li>1500002</li>
+        </ul>
+      </td>
+      <td class="products">
+        <ul>
+          <li>XDR for Cloud - Azure Activity Logs</li>
+          <li>sgm</li>
+        </ul>
+      </td>
     </tr>
     <tr>
       <td class="field-name">eventTime</td>
@@ -955,7 +965,12 @@ This documentation provides detailed information about all fields available for 
       <td class="general-field">-</td>
       <td class="description">The original event log string</td>
       <td class="example">{&quot;RoleLocation&quot;: &quot;Japan East&quot;, &quot;Stamp&quot;: &quot;FDWorker&quot;, &quot;ReleaseVersion&quot;: &quot;6.2024.42.16+5d1e2c2.release_2024w42&quot;, &quot;time&quot;: &quot;2025-01-13T01:27:41.8080097Z&quot;}</td>
-      <td class="products">XDR for Cloud - Azure Activity Logs</td>
+      <td class="products">
+        <ul>
+          <li>XDR for Cloud - Azure Activity Logs</li>
+          <li>sgm</li>
+        </ul>
+      </td>
     </tr>
   </tbody>
 </table>
