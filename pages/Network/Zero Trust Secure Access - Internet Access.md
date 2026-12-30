@@ -360,10 +360,10 @@ This documentation provides detailed information about all fields available for 
       <td class="description">The authentication method</td>
       <td class="example">
         <ul>
-          <li>ordereddict({&#x27;Cookie JWT&#x27;: &#x27;Authenticated by browser cookie with JWT token&#x27;})</li>
-          <li>ordereddict({&#x27;Agent JWT&#x27;: &#x27;Authenticated by Secure Access Module with JWT token&#x27;})</li>
-          <li>ordereddict({&#x27;IP&#x27;: &#x27;Authentication bypassed by private IP.&#x27;})</li>
-          <li>ordereddict({&#x27;No Auth&#x27;: &#x27;No authentication.&#x27;})</li>
+          <li>ordereddict([(&#x27;Cookie JWT&#x27;, &#x27;Authenticated by browser cookie with JWT token&#x27;)])</li>
+          <li>ordereddict([(&#x27;Agent JWT&#x27;, &#x27;Authenticated by Secure Access Module with JWT token&#x27;)])</li>
+          <li>ordereddict([(&#x27;IP&#x27;, &#x27;Authentication bypassed by private IP.&#x27;)])</li>
+          <li>ordereddict([(&#x27;No Auth&#x27;, &#x27;No authentication.&#x27;)])</li>
         </ul>
       </td>
       <td class="products">Zero Trust Secure Access - Internet Access</td>
@@ -1982,8 +1982,8 @@ This documentation provides detailed information about all fields available for 
       <td class="description">The Zero Trust Internet Access gateway location</td>
       <td class="example">
         <ul>
-          <li>ordereddict({&#x27;Public/Home network&#x27;: &#x27;The default cloud gateway.&#x27;})</li>
-          <li>ordereddict({&#x27;Anything else&#x27;: &#x27;The pre-defined location name of cloud gateway or on-premises gateway.&#x27;})</li>
+          <li>ordereddict([(&#x27;Public/Home network&#x27;, &#x27;The default cloud gateway.&#x27;)])</li>
+          <li>ordereddict([(&#x27;Anything else&#x27;, &#x27;The pre-defined location name of cloud gateway or on-premises gateway.&#x27;)])</li>
         </ul>
       </td>
       <td class="products">Zero Trust Secure Access - Internet Access</td>
@@ -2216,12 +2216,12 @@ This documentation provides detailed information about all fields available for 
       <td class="description">The Zero Trust Internet Access gateway service mode</td>
       <td class="example">
         <ul>
-          <li>ordereddict({&#x27;Proxy&#x27;: &#x27;Zero Trust Internet Access On-Premises Gateway with forward proxy mode configured&#x27;})</li>
-          <li>ordereddict({&#x27;Forward&#x27;: &#x27;Zero Trust Internet Access On-Premises Gateway with forward proxy mode and port forwarding configured&#x27;})</li>
-          <li>ordereddict({&#x27;ICAP&#x27;: &#x27;Zero Trust Internet Access On-Premises Gateway with ICAP configured&#x27;})</li>
-          <li>ordereddict({&#x27;Reverse&#x27;: &#x27;Zero Trust Internet Access On-Premises Gateway with reverse proxy mode configured&#x27;})</li>
-          <li>ordereddict({&#x27;Proxy (xx)&#x27;: &#x27;Cloud Gateway in xx PoP with forward proxy mode&#x27;})</li>
-          <li>ordereddict({&#x27;Forward (xx)&#x27;: &#x27;Cloud Gateway in xx PoP with forward proxy mode for port forwarding&#x27;})</li>
+          <li>ordereddict([(&#x27;Proxy&#x27;, &#x27;Zero Trust Internet Access On-Premises Gateway with forward proxy mode configured&#x27;)])</li>
+          <li>ordereddict([(&#x27;Forward&#x27;, &#x27;Zero Trust Internet Access On-Premises Gateway with forward proxy mode and port forwarding configured&#x27;)])</li>
+          <li>ordereddict([(&#x27;ICAP&#x27;, &#x27;Zero Trust Internet Access On-Premises Gateway with ICAP configured&#x27;)])</li>
+          <li>ordereddict([(&#x27;Reverse&#x27;, &#x27;Zero Trust Internet Access On-Premises Gateway with reverse proxy mode configured&#x27;)])</li>
+          <li>ordereddict([(&#x27;Proxy (xx)&#x27;, &#x27;Cloud Gateway in xx PoP with forward proxy mode&#x27;)])</li>
+          <li>ordereddict([(&#x27;Forward (xx)&#x27;, &#x27;Cloud Gateway in xx PoP with forward proxy mode for port forwarding&#x27;)])</li>
         </ul>
       </td>
       <td class="products">Zero Trust Secure Access - Internet Access</td>
